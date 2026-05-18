@@ -1,0 +1,2 @@
+# kelajak
+barcha ijodiy ishlarim
